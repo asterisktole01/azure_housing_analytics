@@ -1,0 +1,338 @@
+,Unnamed: 0,locationFk,locationLevel,propertyCategory,totalProperties
+0,0,12900000.0,province,House & Lot,1
+1,1,12906000.0,city,House & Lot,4
+2,2,15500000.0,province,House & Lot,226
+3,3,15500000.0,province,Vacant Lot,20
+4,4,15503000.0,city,House & Lot,1
+5,5,15503000.0,city,Townhouse,3
+6,6,15518000.0,city,House & Lot,6
+7,7,15518000.0,city,Vacant Lot,7
+8,8,15532000.0,city,House & Lot,7
+9,9,15532000.0,city,Lot with Improvement,6
+10,10,15532000.0,city,Vacant Lot,24
+11,11,15546000.0,city,Vacant Lot,3
+12,12,21500000.0,province,House & Lot,4
+13,13,21529000.0,city,Lot with Improvement,3
+14,14,23108000.0,city,House & Lot,2
+15,15,23108000.0,city,Vacant Lot,1
+16,16,23114000.0,city,House & Lot,9
+17,17,23135000.0,city,House & Lot,2
+18,18,30800000.0,province,Duplex,91
+19,19,30800000.0,province,House & Lot,28
+20,20,30800000.0,province,Townhouse,84
+21,21,30800000.0,province,Vacant Lot,11
+22,22,30803000.0,city,Duplex,1
+23,23,30803000.0,city,House & Lot,1
+24,24,30803000.0,city,Townhouse,3
+25,25,31400000.0,province,Condominium,110
+26,26,31400000.0,province,Duplex,7
+27,27,31400000.0,province,House & Lot,83
+28,28,31400000.0,province,Lot with Improvement,8
+29,29,31400000.0,province,Townhouse,226
+30,30,31400000.0,province,Vacant Lot,208
+31,31,31410000.0,city,House & Lot,8
+32,32,31410000.0,city,Townhouse,3
+33,33,31410000.0,city,Vacant Lot,1
+34,34,31412000.0,city,Lot with Improvement,3
+35,35,31412000.0,city,Townhouse,6
+36,36,31412000.0,city,Vacant Lot,2
+37,37,31420000.0,city,Duplex,9
+38,38,31420000.0,city,House & Lot,113
+39,39,31420000.0,city,Townhouse,31
+40,40,31420000.0,city,Vacant Lot,816
+41,41,34900000.0,province,House & Lot,11
+42,42,34900000.0,province,Vacant Lot,18
+43,43,34903000.0,city,Condominium,1
+44,44,34903000.0,city,Duplex,3
+45,45,34903000.0,city,House & Lot,25
+46,46,34903000.0,city,Lot with Improvement,2
+47,47,34903000.0,city,Townhouse,23
+48,48,34903000.0,city,Vacant Lot,21
+49,49,34908000.0,city,House & Lot,8
+50,50,34908000.0,city,Lot with Improvement,3
+51,51,34926000.0,city,Duplex,7
+52,52,34926000.0,city,House & Lot,23
+53,53,35400000.0,province,Duplex,14
+54,54,35400000.0,province,House & Lot,29
+55,55,35400000.0,province,Townhouse,346
+56,56,35400000.0,province,Vacant Lot,2
+57,57,35401000.0,city,Duplex,3
+58,58,35401000.0,city,House & Lot,2
+59,59,35401000.0,city,Lot with Improvement,3
+60,60,35401000.0,city,Townhouse,124
+61,61,35401000.0,city,Vacant Lot,5
+62,62,35409000.0,city,Duplex,1
+63,63,35409000.0,city,House & Lot,2
+64,64,35409000.0,city,Townhouse,175
+65,65,35416000.0,city,Duplex,6
+66,66,35416000.0,city,House & Lot,20
+67,67,35416000.0,city,Lot with Improvement,6
+68,68,35416000.0,city,Townhouse,18
+69,69,35416000.0,city,Vacant Lot,26
+70,70,36900000.0,province,Duplex,13
+71,71,36900000.0,province,House & Lot,4
+72,72,36900000.0,province,Townhouse,112
+73,73,36916000.0,city,Duplex,22
+74,74,36916000.0,city,House & Lot,153
+75,75,36916000.0,city,Lot with Improvement,2
+76,76,36916000.0,city,Townhouse,146
+77,77,36916000.0,city,Vacant Lot,35
+78,78,37100000.0,province,Duplex,19
+79,79,37100000.0,province,House & Lot,130
+80,80,37100000.0,province,Townhouse,49
+81,81,37100000.0,province,Vacant Lot,4
+82,82,41000000.0,province,Condominium,10
+83,83,41000000.0,province,Duplex,49
+84,84,41000000.0,province,House & Lot,51
+85,85,41000000.0,province,Townhouse,231
+86,86,41000000.0,province,Vacant Lot,124
+87,87,41005000.0,city,House & Lot,38
+88,88,41005000.0,city,Townhouse,31
+89,89,41005000.0,city,Vacant Lot,16
+90,90,41014000.0,city,Duplex,7
+91,91,41014000.0,city,House & Lot,17
+92,92,41014000.0,city,Townhouse,48
+93,93,41014000.0,city,Vacant Lot,133
+94,94,41031000.0,city,Duplex,9
+95,95,41031000.0,city,Townhouse,130
+96,96,41031000.0,city,Vacant Lot,24
+97,97,42100000.0,province,Condominium,9
+98,98,42100000.0,province,Duplex,42
+99,99,42100000.0,province,House & Lot,478
+100,100,42100000.0,province,Lot with Improvement,11
+101,101,42100000.0,province,Townhouse,792
+102,102,42100000.0,province,Vacant Lot,112
+103,103,42103000.0,city,Condominium,3
+104,104,42103000.0,city,House & Lot,18
+105,105,42103000.0,city,Lot with Improvement,9
+106,106,42103000.0,city,Townhouse,5
+107,107,42103000.0,city,Vacant Lot,4
+108,108,42105000.0,city,House & Lot,7
+109,109,42106000.0,city,House & Lot,23
+110,110,42106000.0,city,Lot with Improvement,63
+111,111,42106000.0,city,Townhouse,6
+112,112,42106000.0,city,Vacant Lot,22
+113,113,42108000.0,city,Duplex,10
+114,114,42108000.0,city,House & Lot,19
+115,115,42108000.0,city,Lot with Improvement,109
+116,116,42108000.0,city,Townhouse,82
+117,117,42108000.0,city,Vacant Lot,3
+118,118,42109000.0,city,Condominium,36
+119,119,42109000.0,city,House & Lot,21
+120,120,42109000.0,city,Lot with Improvement,12
+121,121,42109000.0,city,Townhouse,48
+122,122,42119000.0,city,Condominium,19
+123,123,42119000.0,city,House & Lot,6
+124,124,42119000.0,city,Vacant Lot,17
+125,125,42122000.0,city,Duplex,20
+126,126,42122000.0,city,House & Lot,260
+127,127,42122000.0,city,Lot with Improvement,2
+128,128,42122000.0,city,Townhouse,74
+129,129,42122000.0,city,Vacant Lot,14
+130,130,43400000.0,province,Condominium,2
+131,131,43400000.0,province,House & Lot,92
+132,132,43400000.0,province,Lot with Improvement,6
+133,133,43400000.0,province,Townhouse,17
+134,134,43400000.0,province,Vacant Lot,30
+135,135,43403000.0,city,House & Lot,8
+136,136,43403000.0,city,Lot with Improvement,9
+137,137,43403000.0,city,Townhouse,10
+138,138,43404000.0,city,Duplex,3
+139,139,43404000.0,city,House & Lot,19
+140,140,43404000.0,city,Townhouse,251
+141,141,43404000.0,city,Vacant Lot,1
+142,142,43405000.0,city,Duplex,3
+143,143,43405000.0,city,House & Lot,149
+144,144,43405000.0,city,Lot with Improvement,19
+145,145,43405000.0,city,Townhouse,56
+146,146,43405000.0,city,Vacant Lot,16
+147,147,43424000.0,city,Duplex,6
+148,148,43424000.0,city,House & Lot,17
+149,149,43424000.0,city,Townhouse,54
+150,150,43424000.0,city,Vacant Lot,9
+151,151,43425000.0,city,Duplex,1
+152,152,43425000.0,city,House & Lot,7
+153,153,43425000.0,city,Lot with Improvement,6
+154,154,43425000.0,city,Vacant Lot,2
+155,155,43428000.0,city,Condominium,7
+156,156,43428000.0,city,House & Lot,19
+157,157,43428000.0,city,Townhouse,3
+158,158,43428000.0,city,Vacant Lot,7
+159,159,45600000.0,province,Duplex,12
+160,160,45600000.0,province,House & Lot,5
+161,161,45600000.0,province,Townhouse,57
+162,162,45624000.0,city,House & Lot,32
+163,163,45624000.0,city,Lot with Improvement,75
+164,164,45624000.0,city,Vacant Lot,146
+165,165,45647000.0,city,Condominium,1
+166,166,45647000.0,city,Duplex,2
+167,167,45647000.0,city,House & Lot,34
+168,168,45647000.0,city,Lot with Improvement,2
+169,169,45647000.0,city,Townhouse,17
+170,170,45800000.0,province,Condominium,17
+171,171,45800000.0,province,Duplex,2
+172,172,45800000.0,province,House & Lot,101
+173,173,45800000.0,province,Lot with Improvement,53
+174,174,45800000.0,province,Townhouse,22
+175,175,45800000.0,province,Vacant Lot,99
+176,176,45802000.0,city,House & Lot,10
+177,177,45802000.0,city,Lot with Improvement,11
+178,178,45802000.0,city,Vacant Lot,16
+179,179,51700000.0,province,House & Lot,1
+180,180,51724000.0,city,House & Lot,1
+181,181,63000000.0,province,House & Lot,7
+182,182,63000000.0,province,Townhouse,473
+183,183,63022000.0,city,Condominium,2
+184,184,63022000.0,city,House & Lot,19
+185,185,63022000.0,city,Lot with Improvement,6
+186,186,63022000.0,city,Vacant Lot,24
+187,187,63035000.0,city,House & Lot,1
+188,188,64500000.0,province,Condominium,1
+189,189,64500000.0,province,House & Lot,9
+190,190,64500000.0,province,Vacant Lot,1
+191,191,64501000.0,city,Duplex,34
+192,192,64501000.0,city,House & Lot,41
+193,193,64501000.0,city,Lot with Improvement,5
+194,194,64501000.0,city,Townhouse,112
+195,195,64501000.0,city,Vacant Lot,15
+196,196,64502000.0,city,House & Lot,1
+197,197,64502000.0,city,Vacant Lot,2
+198,198,64504000.0,city,House & Lot,4
+199,199,64504000.0,city,Vacant Lot,2
+200,200,64516000.0,city,House & Lot,3
+201,201,64527000.0,city,House & Lot,28
+202,202,64531000.0,city,House & Lot,1
+203,203,71200000.0,province,Townhouse,3
+204,204,72200000.0,province,Condominium,6
+205,205,72200000.0,province,House & Lot,9
+206,206,72200000.0,province,Lot with Improvement,5
+207,207,72200000.0,province,Townhouse,13
+208,208,72200000.0,province,Vacant Lot,2
+209,209,72214000.0,city,Townhouse,3
+210,210,72217000.0,city,Condominium,62
+211,211,72217000.0,city,House & Lot,2
+212,212,72217000.0,city,Lot with Improvement,9
+213,213,72217000.0,city,Townhouse,3
+214,214,72217000.0,city,Vacant Lot,171
+215,215,72226000.0,city,Condominium,42
+216,216,72226000.0,city,House & Lot,2
+217,217,72226000.0,city,Lot with Improvement,11
+218,218,72226000.0,city,Townhouse,19
+219,219,72226000.0,city,Vacant Lot,49
+220,220,72230000.0,city,Condominium,33
+221,221,72230000.0,city,Townhouse,5
+222,222,72234000.0,city,Townhouse,3
+223,223,72250000.0,city,House & Lot,31
+224,224,72250000.0,city,Townhouse,1
+225,225,72250000.0,city,Vacant Lot,12
+226,226,74610000.0,city,House & Lot,3
+227,227,83700000.0,province,Duplex,3
+228,228,83700000.0,province,Townhouse,7
+229,229,83738000.0,city,House & Lot,3
+230,230,83738000.0,city,Townhouse,6
+231,231,83738000.0,city,Vacant Lot,151
+232,232,83747000.0,city,House & Lot,2
+233,233,86000000.0,province,Townhouse,1
+234,234,97322000.0,city,Duplex,1
+235,235,97322000.0,city,Lot with Improvement,3
+236,236,97322000.0,city,Townhouse,1
+237,237,97332000.0,city,House & Lot,6
+238,238,97332000.0,city,Lot with Improvement,3
+239,239,97332000.0,city,Vacant Lot,5
+240,240,99701000.0,city,House & Lot,16
+241,241,99701000.0,city,Vacant Lot,6
+242,242,101300000.0,province,House & Lot,1
+243,243,103500000.0,province,House & Lot,11
+244,244,104300000.0,province,Townhouse,3
+245,245,104305000.0,city,Condominium,2
+246,246,104305000.0,city,House & Lot,12
+247,247,104305000.0,city,Lot with Improvement,7
+248,248,104305000.0,city,Townhouse,15
+249,249,104305000.0,city,Vacant Lot,49
+250,250,112315000.0,city,House & Lot,59
+251,251,112315000.0,city,Lot with Improvement,4
+252,252,112315000.0,city,Vacant Lot,1
+253,253,112319000.0,city,Duplex,3
+254,254,112319000.0,city,House & Lot,22
+255,255,112319000.0,city,Lot with Improvement,2
+256,256,112319000.0,city,Vacant Lot,7
+257,257,112402000.0,city,Condominium,38
+258,258,112402000.0,city,House & Lot,108
+259,259,112402000.0,city,Lot with Improvement,13
+260,260,112402000.0,city,Townhouse,1
+261,261,112402000.0,city,Vacant Lot,38
+262,262,112509000.0,city,House & Lot,2
+263,263,112509000.0,city,Lot with Improvement,6
+264,264,112509000.0,city,Vacant Lot,6
+265,265,126300000.0,province,House & Lot,35
+266,266,126303000.0,city,Duplex,1
+267,267,126303000.0,city,House & Lot,44
+268,268,126303000.0,city,Lot with Improvement,3
+269,269,126303000.0,city,Vacant Lot,18
+270,270,126306000.0,city,House & Lot,4
+271,271,126306000.0,city,Lot with Improvement,1
+272,272,126500000.0,province,House & Lot,30
+273,273,126511000.0,city,Duplex,3
+274,274,126511000.0,city,Vacant Lot,2
+275,275,129804000.0,city,House & Lot,2
+276,276,129804000.0,city,Lot with Improvement,3
+277,277,130000000.0,province,Condominium,165
+278,278,130000000.0,province,House & Lot,1
+279,279,133900000.0,city,Condominium,496
+280,280,133900000.0,city,House & Lot,3
+281,281,133900000.0,city,Lot with Improvement,127
+282,282,133900000.0,city,Townhouse,16
+283,283,133900000.0,city,Vacant Lot,13
+284,284,137401000.0,city,Condominium,97
+285,285,137401000.0,city,House & Lot,4
+286,286,137402000.0,city,Condominium,2
+287,287,137402000.0,city,House & Lot,4
+288,288,137402000.0,city,Lot with Improvement,1
+289,289,137402000.0,city,Townhouse,4
+290,290,137403000.0,city,Condominium,227
+291,291,137403000.0,city,House & Lot,5
+292,292,137404000.0,city,Condominium,292
+293,293,137404000.0,city,House & Lot,22
+294,294,137404000.0,city,Lot with Improvement,9
+295,295,137404000.0,city,Townhouse,3
+296,296,137404000.0,city,Vacant Lot,1
+297,297,137405000.0,city,Condominium,8
+298,298,137405000.0,city,House & Lot,5
+299,299,137405000.0,city,Lot with Improvement,4
+300,300,137405000.0,city,Vacant Lot,1
+301,301,137501000.0,city,Condominium,37
+302,302,137501000.0,city,House & Lot,60
+303,303,137501000.0,city,Lot with Improvement,1
+304,304,137501000.0,city,Townhouse,2
+305,305,137501000.0,city,Vacant Lot,32
+306,306,137502000.0,city,Condominium,2
+307,307,137502000.0,city,House & Lot,2
+308,308,137504000.0,city,Condominium,113
+309,309,137504000.0,city,House & Lot,5
+310,310,137504000.0,city,Vacant Lot,3
+311,311,137601000.0,city,Condominium,11
+312,312,137601000.0,city,House & Lot,269
+313,313,137601000.0,city,Townhouse,1
+314,314,137601000.0,city,Vacant Lot,19
+315,315,137602000.0,city,Condominium,83
+316,316,137602000.0,city,House & Lot,5
+317,317,137602000.0,city,Lot with Improvement,1
+318,318,137602000.0,city,Townhouse,1
+319,319,137603000.0,city,Condominium,55
+320,320,137603000.0,city,House & Lot,3
+321,321,137603000.0,city,Vacant Lot,3
+322,322,137604000.0,city,Condominium,122
+323,323,137604000.0,city,House & Lot,22
+324,324,137604000.0,city,Lot with Improvement,1
+325,325,137604000.0,city,Townhouse,4
+326,326,137604000.0,city,Vacant Lot,1
+327,327,137605000.0,city,Condominium,59
+328,328,137605000.0,city,House & Lot,12
+329,329,137607000.0,city,Condominium,888
+330,330,137607000.0,city,House & Lot,3
+331,331,141102000.0,city,House & Lot,4
+332,332,141102000.0,city,Lot with Improvement,3
+333,333,160202000.0,city,House & Lot,11
+334,334,160202000.0,city,Vacant Lot,1
+335,335,160300000.0,province,Duplex,3
+336,336,160300000.0,province,Vacant Lot,1
